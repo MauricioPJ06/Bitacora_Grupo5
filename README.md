@@ -1,13 +1,12 @@
 # Datos y evidencias: Defensas frente a ataques adversariales y envenenamiento de datos en modelos de IA del sector bancario: una revisión sistemática (2024–2026)
 
 ## Autores
-* Mauricio Farod Palma Juipa, Universidad Tecnológica del Perú. Correo: U23218262@utp.edu.pe | ORCID: [0000-0000-0000-0000]
-* Néstor Ángelo Preciado Quispe, Universidad Tecnológica del Perú. Correo: U21310897@utp.edu.pe | ORCID: [0000-0000-0000-0000]
+* Mauricio Farod Palma Juipa, Universidad Tecnológica del Perú. Correo: U23218262@utp.edu.pe
+* Néstor Ángelo Preciado Quispe, Universidad Tecnológica del Perú. Correo: U21310897@utp.edu.pe
 
 ## Artículo asociado
 **Título:** Defensas frente a ataques adversariales y envenenamiento de datos en modelos de IA del sector bancario: una revisión sistemática (2024–2026)  
 **Estado:** Entregable final — Curso Formación para la Investigación - Sistemas (UTP, Sección 42922, Grupo 5)  
-**DOI del artículo:** [Pendiente de asignación]
 
 ## Descripción
 Este repositorio público contiene todas las evidencias verificables que permiten auditar y reproducir la revisión sistemática de la literatura (RSL): protocolo, ecuaciones de búsqueda, exportaciones originales sin editar de Scopus y Web of Science, deduplicación, decisiones de cribado y elegibilidad, búsqueda por bola de nieve, cálculo del coeficiente Kappa de Cohen, evaluación de calidad metodológica (QA), matrices de extracción y vacíos, scripts de análisis en Python, figuras en alta resolución (300 ppi) y declaración de uso de inteligencia artificial.
@@ -15,7 +14,6 @@ Este repositorio público contiene todas las evidencias verificables que permite
 *Nota sobre derechos de autor:* Este repositorio almacena únicamente metadatos, identificadores DOI y fichas de extracción elaboradas por los autores; no distribuye archivos PDF a texto completo protegidos por derechos de autor.
 
 ## Protocolo
-* **Registro:** [Enlace o DOI de OSF si aplica / Protocolo versionado en `01_protocolo/`]
 * **Desviaciones respecto del protocolo inicial:** Se depuraron 6 estudios del cribado preliminar que no cumplían estrictamente los criterios IN3 o EX3 (registrados en `02_corpus_84_mapeo_QA_y_extraccion.xlsx`, hoja `03_Excluidos_Nivel3_6`), consolidando un corpus final de 84 estudios primarios desde bases de datos con 100 % de cobertura en PI1 y PI2.
 
 ## Búsqueda en bases de datos
@@ -27,7 +25,6 @@ Este repositorio público contiene todas las evidencias verificables que permite
 
 * Ecuaciones exactas: `02_busqueda/ecuaciones_por_base.md`
 * Conjunto de validación: 5 estudios clave de control (`[2], [3], [6], [36], [49]`), 5 de 5 recuperados (`02_busqueda/conjunto_validacion.xlsx`).
-* *Nota sobre filtro inicial:* Las exportaciones del 2026-11-03 corresponden a artículos de revista (`100 % Article`, `0` ponencias) en acceso abierto; para mitigar el sesgo de disponibilidad se complementó con búsqueda por bola de nieve sin restricción de acceso abierto apoyada en la biblioteca UTP.
 
 ## Flujo de selección (PRISMA 2020)
 * **Exportados de bases:** 1,342 (Scopus: 970 | WoS: 372)
